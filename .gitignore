@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.env
+# local price history, grows to several MB
+torn_stock_data.json
+torn_stocks_log.csv
